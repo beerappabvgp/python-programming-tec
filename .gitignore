@@ -1,2 +1,11 @@
-./venv
-/venv
+# Python virtual environments
+venv/
+myenv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
