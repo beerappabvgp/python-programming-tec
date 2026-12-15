@@ -1,0 +1,216 @@
+
+
+1.  Increasing Star Triangle
+
+Input: rows = 5
+
+Output:
+
+    *
+    * *
+    * * *
+    * * * *
+    * * * * *
+
+2.  Decreasing Star Triangle
+
+Input: rows = 5
+
+Output:
+
+    * * * * *
+    * * * *
+    * * *
+    * *
+    *
+
+3.  Right-Aligned Star Triangle
+
+Input: rows = 5
+
+Output:
+
+            *
+          * *
+        * * *
+      * * * *
+    * * * * *
+
+4.  Centered Star Pyramid
+
+Input: rows = 5
+
+Output:
+
+            *
+          * * *
+        * * * * *
+      * * * * * * *
+    * * * * * * * * *
+
+5.  Inverted Star Pyramid
+
+Input: rows = 5
+
+Output:
+
+    * * * * * * * * *
+      * * * * * * *
+        * * * * *
+          * * *
+            *
+
+6.  Square Star Pattern
+
+Input: rows = 4, columns = 4
+
+Output:
+
+    * * * *
+    * * * *
+    * * * *
+    * * * *
+
+7.  Increasing Number Triangle
+
+Input: rows = 5
+
+Output:
+
+    1
+    12
+    123
+    1234
+    12345
+
+8.  Repeated Row Number Triangle
+
+Input: rows = 5
+
+Output:
+
+    1
+    22
+    333
+    4444
+    55555
+
+9.  Reverse Number Triangle
+
+Input: rows = 5
+
+Output:
+
+    12345
+    1234
+    123
+    12
+    1
+
+10. Continuous Number Triangle
+
+Input: rows = 4
+
+Output:
+
+    1
+    2 3
+    4 5 6
+    7 8 9 10
+
+11. Alternating 0–1 Triangle
+
+Input: rows = 5
+
+Output:
+
+    1
+    0 1
+    1 0 1
+    0 1 0 1
+    1 0 1 0 1
+
+12. Number Pyramid
+
+Input: rows = 5
+
+Output:
+
+        1
+       121
+      12321
+     1234321
+    123454321
+
+PART B — NUMBER-BASED PROBLEMS
+
+1.  Extract Digits from a Number
+
+Input: 4582
+
+Output:
+
+    2
+    8
+    5
+    4
+
+2.  Sum of Digits
+
+Input: 4583
+
+Output:
+
+    20
+
+Calculation: 4 + 5 + 8 + 3 = 20
+
+3.  Count the Number of Digits
+
+Input: 4583
+
+Output:
+
+    4
+
+4.  Reverse a Number
+
+Input: 12345
+
+Output:
+
+    54321
+
+Another example — Input: 1203
+
+Output:
+
+    3021
+
+5.  Check Whether a Number Is a Palindrome
+
+Input: 12321
+
+Output:
+
+    Palindrome
+
+Another example — Input: 12345
+
+Output:
+
+    Not a palindrome
+
+6.  Check Whether a Number Is Prime
+
+Input: 7
+
+Output:
+
+    Prime
+
+Another example — Input: 9
+
+Output:
+
+    Not prime
