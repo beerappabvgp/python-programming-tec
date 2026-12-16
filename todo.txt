@@ -1,0 +1,45 @@
+prime number program
+palindrome or not
+
+Different ways to create a string
+String indexing 
+String slicing
+string immutability 
+string methods 
+    - lower, upper, strip, replace, split, join
+
+string traversals
+    - using in operator 
+    - using len() function
+
+    - problems 
+        - count vowels 
+
+string comparision
+string manipulation 
+    - using strip, replace 
+
+
+
+
+LISTS
+
+problem list is trying to solve 
+creating a list 
+list indexing 
+list slicing 
+Adding, updating, deleting list elements 
+list methods - append, extend, insert , remove, pop, sort, sorted 
+
+list traversals
+list comprehension
+list searching and list manipulation
+    - count method to count occurences 
+
+problems -
+
+● Reverse a String
+● Valid Palindrome
+● Count Vowels and Consonants
+● First Non-Repeating Character
+● Valid Anagram
