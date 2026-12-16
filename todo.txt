@@ -1,22 +1,22 @@
 prime number program
 palindrome or not
 
-Different ways to create a string
-String indexing 
-String slicing
-string immutability 
-string methods 
+Different ways to create a string - done
+String indexing - done
+String slicing - done
+string immutability - done 
+string methods - done
     - lower, upper, strip, replace, split, join
 
-string traversals
+string traversals - done
     - using in operator 
     - using len() function
 
-    - problems 
+    - problems - done
         - count vowels 
 
-string comparision
-string manipulation 
+string comparision - done
+string manipulation - done
     - using strip, replace 
 
 
@@ -24,11 +24,11 @@ string manipulation
 
 LISTS
 
-problem list is trying to solve 
-creating a list 
-list indexing 
-list slicing 
-Adding, updating, deleting list elements 
+problem list is trying to solve - done 
+creating a list - done
+list indexing - done
+list slicing - done
+Adding, updating, deleting list elements  - done
 list methods - append, extend, insert , remove, pop, sort, sorted 
 
 list traversals
